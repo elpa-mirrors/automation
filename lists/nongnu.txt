@@ -65,6 +65,7 @@ elfeed
 elfeed-web
 elixir-mode
 elpher
+elspell
 emacsql
 engine-mode
 eprolog
