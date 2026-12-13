@@ -95,6 +95,7 @@ dbus-codegen
 debbugs
 delight
 denote
+denote-data
 denote-journal
 denote-markdown
 denote-menu
