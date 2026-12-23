@@ -311,6 +311,7 @@ omn-mode
 on-screen
 orderless
 org
+org-agenda-notify
 org-contacts
 org-edna
 org-gnosis
